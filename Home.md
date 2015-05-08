@@ -13,5 +13,8 @@ To begin, a search engine was created for regex searching of tablets.
 ### A Better Date Extractor
 
 The previous iteration had a relatively naive way of approximating dates. This iteration improved upon the Date Extractor. The group used a genetic algorithm run on a compute cluster to find an optimal Needleman-Wunsch Scoring Matrix with which to match dates. This code is mainly in the [tst folder](https://github.com/ZacharyWFox/wwucsseniorprojectcuneiform/tree/master/tst) of the repository
-
-[More to come] 
+ 
+[More to come]
+### For Potential Employers
+Zachary Fox's contributions are listed [here](https://github.com/ZacharyWFox/wwucsseniorprojectcuneiform/wiki/For-Potential-Employers-of-Zachary-Fox)
+ 
