@@ -1,4 +1,4 @@
-# A Note for Potential Employers
+# A Note on Authorship
 
 For employers who are vetting Zachary Fox, this is a list of all classes that he had ownership of. Bolded names contain the most interesting and important contributions to the project.
 
@@ -18,3 +18,5 @@ For employers who are vetting Zachary Fox, this is a list of all classes that he
 
 ### src/cuneiform
 * CallableDateExtractor.java
+
+Blame will shed light on specific contributions within these files. Thank you for your interest.
